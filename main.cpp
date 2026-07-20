@@ -47,6 +47,12 @@ int main()
         angle += delta_angle;
 
         DrawCircleV(
+            screen_center,
+            2.0f,
+            BLACK
+        );
+
+        DrawCircleV(
             screen_center + circle1_position,
             circle1_radius,
             ColorFromNormalized(circle1_color)
@@ -56,12 +62,6 @@ int main()
             screen_center + circle2_position,
             circle2_radius,
             ColorFromNormalized(circle2_color)
-        );
-
-        DrawCircleV(
-            screen_center,
-            2.0f,
-            BLACK
         );
 
         EndDrawing();
