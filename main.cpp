@@ -5,8 +5,8 @@ constexpr int SCREEN_HEIGHT { 600 };
 
 int main()
 {
-    float circle_x { 0.0f };
-    float circle_y { 0.0f };
+    int circle_x { 0 };
+    int circle_y { 0 };
 
     float circle_radius { 32.0f };
 
