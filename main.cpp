@@ -1,16 +1,16 @@
 #include "raylib.h"
 
+constexpr int SCREEN_WIDTH { 800 };
+constexpr int SCREEN_HEIGHT { 600 };
+
 int main()
 {
-    constexpr int screen_width { 800 };
-    constexpr int screen_height { 600 };
-
     float circle_x { 0.0f };
     float circle_y { 0.0f };
 
     float circle_radius { 32.0f };
 
-    InitWindow(screen_width, screen_height, "Intro Project");
+    InitWindow(SCREEN_WIDTH, SCREEN_HEIGHT, "Intro Project");
 
     SetTargetFPS(60);
 
@@ -21,8 +21,8 @@ int main()
         ClearBackground(RAYWHITE);
 
         DrawCircle(
-            screen_width / 2 + circle_x,
-            screen_height / 2 + circle_y,
+            SCREEN_WIDTH / 2 + circle_x,
+            SCREEN_HEIGHT / 2 + circle_y,
             circle_radius,
             BLUE
         );
